@@ -25,7 +25,7 @@ _10  Reporters_
 * Stephen
 * Alexandra
 
-_5 Web Designers_
+_4 Web Developers_
 * Kyla
 * Ysabel 
 * Denise
