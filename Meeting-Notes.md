@@ -1,8 +1,8 @@
-### Summary of Meeting
+## Summary of Meeting
 
 Date: 11/13/24
 
-Duration: 8:10 —  8:49
+Duration: 8:10 pm —  8:49 pm
 
 ## Main Notes
 - **Please create your own GitHub account** so we can add everyone as collaborators.  
