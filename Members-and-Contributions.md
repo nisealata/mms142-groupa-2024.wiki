@@ -12,4 +12,4 @@
 * **Amonoy, Francis Gabriel**- Head Reporter, Outline, Introduction 2nd Part Writer
 * **Alcanar, Krystal**- Web Developer (CSS)
 * **Adriano, Josh Andrei**- Summary & Conclusion Writer
-* **Diantha Ysabel Albaño**- Web Developer (CSS)
+* **Albaño, Diantha Ysabel**- Web Developer (CSS)
