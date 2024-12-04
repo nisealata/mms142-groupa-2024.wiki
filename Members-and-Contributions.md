@@ -10,6 +10,6 @@
 * **Ancheta, Mariana Joaquina**-   Introduction 1st Part Writer
 * **Agtoto, Stephen John**- The Consumer Experience with Physical Retail Shopping Section Co-Writer
 * **Amonoy, Francis Gabriel**- Head Reporter, Outline, Introduction 2nd Part Writer
-* **Alcanar, Krystal**- Web Developer (CSS)
+* **Alcanar, Krystal**- Readme file Writer
 * **Adriano, Josh Andrei**- Summary & Conclusion Writer
 * **Albaño, Diantha Ysabel**- Web Developer (CSS)
